@@ -1,0 +1,8 @@
+[package]
+name = "hstl"
+version = "0.1.0"
+edition = "2024"
+description = "hjunl standard library: rebuilding Rust std pieces from scratch"
+publish = false
+
+[dependencies]
